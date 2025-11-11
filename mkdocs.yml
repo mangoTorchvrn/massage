@@ -1,0 +1,5 @@
+site_name: massage
+site_name: My site
+site_url: https://mangoTorchvrn.github.io/massage/
+theme:
+  name: material
